@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.17](https://github.com/toanju/coredns/compare/v0.6.16...v0.6.17) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update golang:1.27.5 docker digest to 6d027ef ([#389](https://github.com/toanju/coredns/issues/389)) ([26eae10](https://github.com/toanju/coredns/commit/26eae1065bc8dae97ec655b81859fd4f2cbc16e4))
+
 ## [0.6.16](https://github.com/toanju/coredns/compare/v0.6.15...v0.6.16) (2026-12-11)
 
 
